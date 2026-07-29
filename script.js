@@ -1,5 +1,5 @@
 // ==============================
-// Mahmeera WhatsApp Order Script
+// Mahmeera Jewelry WhatsApp Order
 // ==============================
 
 // Your WhatsApp Number
@@ -8,7 +8,7 @@ const whatsappNumber = "923192940813";
 // Select all order buttons
 const orderButtons = document.querySelectorAll(".order-btn");
 
-// Add click event to every button
+// Add click event
 orderButtons.forEach(button => {
 
     button.addEventListener("click", function () {
@@ -19,26 +19,27 @@ orderButtons.forEach(button => {
         const productCode = this.dataset.code;
 
         const message =
-`🛍️ Hello Mahmeera!
+`💎 Hello Mahmeera Jewelry!
 
-I want to order this product.
+I would like to order this jewelry item.
 
-📦 Product Name: ${productName}
+💍 Product: ${productName}
 🏷️ Brand: ${productBrand}
 💰 Price: ${productPrice}
 🔖 Product Code: ${productCode}
 
-Please tell me:
+Please provide:
 
-✅ Available Sizes
-✅ Available Colors
-✅ Delivery Charges
-✅ Payment Method
+✨ Availability
+📏 Size (if applicable)
+🎨 Available Colors
+🚚 Delivery Charges
+💳 Payment Method
 
 Thank You 😊`;
 
         const whatsappURL =
-            `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+        `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
 
         window.open(whatsappURL, "_blank");
 
