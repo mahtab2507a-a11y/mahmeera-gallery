@@ -1,9 +1,9 @@
 // ==============================
-// Mahmeera Jewelry WhatsApp Order
+// Mahmeera Jewelry Instagram Order
 // ==============================
 
-// Your WhatsApp Number
-const whatsappNumber = "923192940813";
+// Your Instagram Profile
+const instagramURL = "https://www.instagram.com/mahmeeraofficial.0/";
 
 // Select all order buttons
 const orderButtons = document.querySelectorAll(".order-btn");
@@ -18,30 +18,23 @@ orderButtons.forEach(button => {
         const productPrice = this.dataset.price;
         const productCode = this.dataset.code;
 
-        const message =
-`💎 Hello Mahmeera Jewelry!
+        // Open Instagram Profile
+        window.open(instagramURL, "_blank");
 
-I would like to order this jewelry item.
+        // Show Message
+        setTimeout(() => {
+            alert(
+`📩 Please send us a DM on Instagram.
 
-💍 Product: ${productName}
-🏷️ Brand: ${productBrand}
-💰 Price: ${productPrice}
-🔖 Product Code: ${productCode}
+Product: ${productName}
+Brand: ${productBrand}
+Price: ${productPrice}
+Code: ${productCode}
 
-Please provide:
-
-✨ Availability
-📏 Size (if applicable)
-🎨 Available Colors
-🚚 Delivery Charges
-💳 Payment Method
-
-Thank You 😊`;
-
-        const whatsappURL =
-        `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
-
-        window.open(whatsappURL, "_blank");
+Instagram:
+@mahmeeraofficial.0`
+            );
+        }, 500);
 
     });
 
