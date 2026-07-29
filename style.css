@@ -10,9 +10,12 @@
 body{
     background:#FFF8F8;
     color:#444;
+    line-height:1.6;
 }
 
-/* Gallery */
+/* =========================
+   Gallery Section
+========================= */
 
 .gallery{
     width:100%;
@@ -29,12 +32,13 @@ body{
     font-size:18px;
     text-transform:uppercase;
     letter-spacing:3px;
+    margin-bottom:10px;
 }
 
 .title h1{
     color:#5C4A4A;
     font-size:48px;
-    margin:15px 0;
+    margin-bottom:10px;
 }
 
 .title p{
@@ -42,7 +46,9 @@ body{
     font-size:18px;
 }
 
-/* Grid */
+/* =========================
+   Products Grid
+========================= */
 
 .gallery-container{
     display:grid;
@@ -50,7 +56,9 @@ body{
     gap:30px;
 }
 
-/* Card */
+/* =========================
+   Product Card
+========================= */
 
 .card{
     background:#fff;
@@ -58,7 +66,7 @@ body{
     overflow:hidden;
     border:1px solid #F4DADA;
     box-shadow:0 10px 25px rgba(0,0,0,.08);
-    transition:.3s;
+    transition:.35s ease;
 }
 
 .card:hover{
@@ -66,11 +74,13 @@ body{
     box-shadow:0 18px 35px rgba(210,140,140,.25);
 }
 
-/* Image */
+/* =========================
+   Product Image
+========================= */
 
 .card img{
     width:100%;
-    height:350px;
+    height:340px;
     object-fit:cover;
     transition:.4s;
 }
@@ -79,7 +89,9 @@ body{
     transform:scale(1.05);
 }
 
-/* Info */
+/* =========================
+   Product Info
+========================= */
 
 .info{
     padding:20px;
@@ -88,72 +100,92 @@ body{
 
 .info h3{
     color:#5C4A4A;
+    font-size:22px;
     margin-bottom:10px;
-    font-size:24px;
 }
 
 .brand{
     color:#D28C8C;
-    margin-bottom:8px;
+    font-size:15px;
+    margin-bottom:6px;
 }
 
 .code{
     color:#999;
-    margin-bottom:10px;
+    font-size:14px;
+    margin-bottom:8px;
 }
 
 .price{
     color:#C97A7A;
     font-size:28px;
     font-weight:bold;
-    margin-bottom:20px;
+    margin-bottom:18px;
 }
 
-/* Button */
+
+/* =========================
+   Order Button
+========================= */
 
 .order-btn{
     width:100%;
-    padding:15px;
+    padding:14px;
     border:none;
     border-radius:50px;
     cursor:pointer;
     background:linear-gradient(135deg,#EAB6B6,#D28C8C);
     color:#fff;
-    font-size:17px;
+    font-size:16px;
     font-weight:600;
     display:flex;
     justify-content:center;
     align-items:center;
     gap:10px;
-    transition:.3s;
+    transition:.35s ease;
 }
 
 .order-btn:hover{
     background:linear-gradient(135deg,#D28C8C,#C16F6F);
     transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(210,140,140,.35);
+}
+
+.order-btn:active{
+    transform:scale(.98);
 }
 
 .order-btn i{
-    font-size:20px;
+    font-size:18px;
 }
 
-/* Footer */
+/* =========================
+   Footer
+========================= */
 
 .footer{
     margin-top:60px;
     background:#FDEEEE;
     text-align:center;
     padding:40px 20px;
+    border-top:1px solid #F4DADA;
 }
 
 .footer h2{
     color:#C97A7A;
+    font-size:28px;
     margin-bottom:10px;
 }
 
 .footer p{
     color:#777;
+    font-size:15px;
+    margin:8px 0;
 }
+
+/* =========================
+   Social Icons
+========================= */
 
 .social{
     margin:20px 0;
@@ -170,39 +202,249 @@ body{
     color:#C97A7A;
     border-radius:50%;
     margin:0 8px;
-    transition:.3s;
+    font-size:18px;
+    transition:.35s ease;
     box-shadow:0 5px 15px rgba(0,0,0,.08);
 }
 
 .social a:hover{
     background:#C97A7A;
-    color:#886161;
+    color:#fff;
+    transform:translateY(-5px);
 }
 
-/* Responsive */
+/* =========================
+   Scrollbar
+========================= */
 
-@media(max-width:992px){
-    .gallery-container{
-        grid-template-columns:repeat(2,1fr);
-    }
+::-webkit-scrollbar{
+    width:10px;
 }
 
-@media(max-width:768px){
+::-webkit-scrollbar-track{
+    background:#FFF8F8;
+}
 
-    .gallery{
-        padding:40px 20px;
-    }
+::-webkit-scrollbar-thumb{
+    background:#D28C8C;
+    border-radius:20px;
+}
 
-    .gallery-container{
-        grid-template-columns:1fr;
-    }
+::-webkit-scrollbar-thumb:hover{
+    background:#C97A7A;
+}
 
-    .title h1{
-        font-size:34px;
-    }
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
 
-    .card img{
-        height:300px;
-    }
+/* Laptop */
+@media (max-width:1200px){
+
+.gallery{
+    padding:50px 6%;
+}
+
+.gallery-container{
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.card img{
+    height:300px;
+}
+
+}
+
+/* Tablet */
+@media (max-width:992px){
+
+.gallery{
+    padding:45px 5%;
+}
+
+.gallery-container{
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.title h1{
+    font-size:38px;
+}
+
+.title p{
+    font-size:16px;
+}
+
+.card img{
+    height:260px;
+}
+
+.info{
+    padding:18px;
+}
+
+.info h3{
+    font-size:20px;
+}
+
+.price{
+    font-size:24px;
+}
+
+}
+
+/* Mobile */
+@media (max-width:768px){
+
+.gallery{
+    padding:30px 15px;
+}
+
+.title h5{
+    font-size:14px;
+}
+
+.title h1{
+    font-size:28px;
+}
+
+.title p{
+    font-size:14px;
+}
+
+.gallery-container{
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+}
+
+.card{
+    border-radius:15px;
+}
+
+.card img{
+    height:180px;
+}
+
+.info{
+    padding:12px;
+}
+
+.info h3{
+    font-size:15px;
+    margin-bottom:6px;
+}
+
+.brand,
+.code{
+    font-size:11px;
+}
+
+.price{
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.order-btn{
+    padding:10px;
+    font-size:12px;
+}
+
+.order-btn i{
+    font-size:14px;
+}
+
+.footer{
+    padding:30px 15px;
+}
+
+.footer h2{
+    font-size:22px;
+}
+
+.footer p{
+    font-size:14px;
+}
+
+.social a{
+    width:40px;
+    height:40px;
+    margin:4px;
+}
+
+}
+
+/* Small Mobile */
+@media (max-width:480px){
+
+.gallery-container{
+    grid-template-columns:repeat(2,1fr);
+    gap:10px;
+}
+
+.card img{
+    height:150px;
+}
+
+.info{
+    padding:10px;
+}
+
+.info h3{
+    font-size:13px;
+}
+
+.brand,
+.code{
+    font-size:10px;
+}
+
+.price{
+    font-size:16px;
+}
+
+.order-btn{
+    padding:8px;
+    font-size:11px;
+}
+
+.order-btn i{
+    font-size:13px;
+}
+
+}
+
+/* Very Small Phones */
+@media (max-width:360px){
+
+.gallery-container{
+    grid-template-columns:repeat(2,1fr);
+    gap:8px;
+}
+
+.card img{
+    height:130px;
+}
+
+.title h1{
+    font-size:22px;
+}
+
+.info h3{
+    font-size:12px;
+}
+
+.price{
+    font-size:14px;
+}
+
+.order-btn{
+    padding:7px;
+    font-size:10px;
+}
+
+.order-btn i{
+    font-size:12px;
+}
 
 }
